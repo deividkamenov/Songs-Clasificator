@@ -1,0 +1,1 @@
+This project aims to predict the genre of a song based on different characteristics like tonality, acoustics, tempo, loudness using different machine learning algorithms like linear and logistic regression, KNN, decision tree, random forest and so on
